@@ -5,9 +5,9 @@ import { MdOutlineEmail, MdOutlineLanguage } from "react-icons/md";
 
 const contacts = [
   { href: "https://wa.me/96171365282", label: "WhatsApp", value: "+961 71 365 282", Icon: FaWhatsapp },
-  { href: "mailto:support@vision-rise.co", label: "Email", value: "support@vision-rise.co", Icon: MdOutlineEmail },
+  { href: "mailto:support@visionriselb.com", label: "Email", value: "support@visionriselb.com", Icon: MdOutlineEmail },
   { href: "https://www.instagram.com/vision.rise.co/", label: "Instagram", value: "@vision.rise.co", Icon: FaInstagram },
-  { href: "https://vision-rise.co", label: "Website", value: "vision-rise.co", Icon: MdOutlineLanguage },
+  { href: "https://visionriselb.com", label: "Website", value: "visionriselb.com", Icon: MdOutlineLanguage },
 ];
 
 const facts = ["Founded Sep 2026", "Setup, training, support"];
@@ -52,7 +52,7 @@ const VisionRiseSection = () => {
 
             <div className="mt-4 grid grid-cols-2 gap-2 sm:flex sm:gap-3">
               <Link
-                href="https://vision-rise.co"
+                href="https://visionriselb.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-10 items-center justify-center rounded-full bg-gradient-to-br from-blue-400 to-blue-600 px-4 text-sm font-medium text-white transition hover:opacity-90"

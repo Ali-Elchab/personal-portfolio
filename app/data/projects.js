@@ -52,7 +52,7 @@ export const projects = [
       "Cloudflare",
       "Docker",
     ],
-    links: { liveUrl: "https://appointlyapp.org" },
+    links: { liveUrl: "https://appointlylb.com" },
   },
   {
     slug: "dsr",
